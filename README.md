@@ -5,10 +5,10 @@
 
 Trabalho desenvolvido pelos alunos do Módulo 5 (Período Noturno) de ADS do **IFSP Bragança Paulista**:
 
-* **Paulo Henrique Do Amaral Cavalcante**
 * **Gabriel Dias Ribeiro**
 * **Lucas Moscofian Gimenez**
 * **Matheus de Souza Lopes**
+* **Paulo Henrique Do Amaral Cavalcante**
 
 ### Orientação
 
@@ -52,8 +52,7 @@ O modelo final atingiu um desempenho robusto, priorizando a deteção eficaz do 
 | --- | --- | --- | --- | --- |
 | **Não Evasão** | 0.97 | 0.89 | 0.93 | 169 |
 | **Evasão** | 0.53 | 0.81 | 0.64 | 26 |
-|
-|
+| |
 | **Acurácia (Accuracy)** |  |  | **0.88** | **195** |
 | **Média Macro (Macro Avg)** | 0.75 | 0.85 | 0.78 | 195 |
 | **Média Ponderada (Weighted Avg)** | 0.91 | 0.88 | 0.89 | 195 |
